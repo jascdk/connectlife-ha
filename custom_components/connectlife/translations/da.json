@@ -659,6 +659,9 @@
       "doorstatus": {
         "name": "D\u00f8r"
       },
+      "dryfilterremindflag": {
+        "name": "Rens fnugfilter"
+      },
       "eco_mode": {
         "name": "ECO-tilstand"
       },
@@ -1337,6 +1340,9 @@
       "permanent_pot_detection": {
         "name": "Permanent grydegenkendelse"
       },
+      "permanentremotestart": {
+        "name": "Permanent fjernbetjening"
+      },
       "preheat": {
         "name": "Forvarm"
       },
@@ -1955,6 +1961,9 @@
       "sl6_status": {
         "name": "Zone 6: status"
       },
+      "smart_dry_function": {
+        "name": "Automatisk d\u00f8r\u00e5bning"
+      },
       "soft_pairing_setting": {
         "name": "Indstilling for bl\u00f8d parring"
       },
@@ -2426,7 +2435,7 @@
         }
       },
       "downlight_lighttime": {
-        "name": "Tromlelysets varighed",
+        "name": "Varighed af tromlelys",
         "state": {
           "1_min": "1 min",
           "2_min": "2 min",
@@ -2448,8 +2457,7 @@
         "state": {
           "high": "H\u00f8j",
           "low": "Lav",
-          "medium": "Mellem",
-          "none": "Ingen"
+          "medium": "Mellem"
         }
       },
       "dry_time": {
@@ -2619,7 +2627,7 @@
         }
       },
       "screensavertime": {
-        "name": "Timeout for pausesk\u00e6rm",
+        "name": "Pausesk\u00e6rmtid",
         "state": {
           "2_min": "2 min",
           "4_min": "4 min",
@@ -2630,50 +2638,60 @@
         "name": "Valgt program",
         "state": {
           "ai_super_wash": "AI supervask",
+          "air_refresh": "Luftopfriskning",
           "allergy_care": "Allergipleje",
           "auto": "Auto",
-          "baby_care": "Babypleje",
+          "baby_care": "Babyt\u00f8j",
           "bedding": "Senget\u00f8j",
           "clean_dry_60": "Clean dry 60",
-          "cool_air": "Kold luft",
+          "cool_air": "K\u00f8lig luft",
           "cotton": "Bomuld",
           "cotton_dry": "Bomuld t\u00f8r",
+          "cotton_storage": "Bomuld skabst\u00f8r",
           "daily_wash": "Daglig vask",
-          "dark_wash": "M\u00f8rk vask",
+          "dark_clothes": "M\u00f8rkt t\u00f8j",
           "delicates": "Finvask",
-          "denim": "Denim",
           "down": "Dun",
           "drum_clean": "Tromlerens",
           "duvet": "Dyne",
           "eco": "Eco",
           "eco_40_60": "Eco 40-60",
+          "extra_hygiene": "Ekstra hygiejne",
+          "fast89": "Fast89",
           "full_load": "Fuld last",
           "full_load_49": "Fuld last 49",
           "full_load_59": "Fuld last 59",
           "hand_wash": "H\u00e5ndvask",
-          "ion_refresh": "Ion refresh",
+          "ion_refresh": "Ionopfriskning",
+          "iron": "Strygning",
+          "jackets_coats": "Jakker/frakker",
           "jeans": "Jeans",
           "mix": "Mix",
           "pets": "K\u00e6ledyr",
+          "pillow": "Pude",
+          "plush_toys": "Bamser",
           "power_30": "Power 30",
           "power_39": "Power 39",
           "power_49": "Power 49",
-          "power_speed_79": "Power speed 79",
+          "power_speed_79": "Turbohastighed 79'",
           "quick_15": "Hurtig 15",
           "quick_30": "Hurtig 30",
-          "rack_dry": "Stativt\u00f8rring",
+          "rack_dry": "Stativt\u00f8r",
           "refresh": "Opfrisk",
           "rinse_spin": "Skyl + centrifugering",
+          "sensitive": "Sensitiv",
           "shirts": "Skjorter",
           "silk_delicate": "Silke/finvask",
+          "sneakers_slippers": "Sneakers/hjemmesko",
           "spin": "Centrifugering",
           "sportswear": "Sportst\u00f8j",
+          "standard": "Standard",
           "synthetic": "Syntetisk",
           "synthetic_dry": "Syntetisk t\u00f8r",
           "time": "Tid",
-          "time_dry": "Tidst\u00f8rring",
+          "time_dry": "T\u00f8rretid",
           "towels": "H\u00e5ndkl\u00e6der",
-          "turbo_speed": "Turbohastighed",
+          "underwear": "Undert\u00f8j",
           "warm_dry": "Varm t\u00f8rring",
           "wash_and_dry_49": "Vask og t\u00f8r 49",
           "wash_and_dry_60": "Vask og t\u00f8r 60",
@@ -2690,7 +2708,7 @@
           "anti_allergy_cotton": "Antiallergi bomuld",
           "anti_allergy_synthetic": "Antiallergi syntetisk",
           "auto": "Auto",
-          "baby_care": "Babypleje",
+          "baby_care": "Babyt\u00f8j",
           "bedding": "Senget\u00f8j",
           "bleaching": "Blegning",
           "clean": "Reng\u00f8r",
@@ -4541,7 +4559,6 @@
       "error_code": {
         "name": "Fejlkode",
         "state": {
-          "clean_lint_filter": "Reng\u00f8r fnugfilter",
           "detergent_drawer_open": "Vaskemiddelskuffe \u00e5ben",
           "error_f01": "F01 \u2013 fejl ved vandindl\u00f8b",
           "error_f03": "F03 \u2013 fejl ved udpumpning",
@@ -4564,6 +4581,7 @@
           "error_f22": "F22 \u2013 kommunikationsfejl i modul",
           "error_f23": "F23 \u2013 fejl i elektronikmodul",
           "error_f24": "F24 \u2013 overl\u00f8b af vandniveau",
+          "error_f29": "F29 - Fnugfilteralarm",
           "fan_fault_180": "Bl\u00e6serfejl (180)",
           "fan_fault_181": "Bl\u00e6serfejl (181)",
           "fan_fault_182": "Bl\u00e6serfejl (182)",
@@ -5999,7 +6017,7 @@
         "state": {
           "allergy_care": "Allergipleje",
           "auto": "Auto",
-          "baby_care": "Babypleje",
+          "baby_care": "Babyt\u00f8j",
           "bedding": "Senget\u00f8j",
           "cotton": "Bomuld",
           "cotton_dry": "Bomuld t\u00f8r",
