@@ -2457,7 +2457,8 @@
         "state": {
           "high": "H\u00f8j",
           "low": "Lav",
-          "medium": "Mellem"
+          "medium": "Mellem",
+          "none": "Ingen"
         }
       },
       "dry_time": {
@@ -2638,7 +2639,8 @@
       "selected_program_id": {
         "name": "Valgt program",
         "state": {
-          "ai_super_wash": "AI super vask",
+          "20_c": "20 \u00b0C",
+          "ai_super_wash": "AI supervask",
           "air_refresh": "Luftopfriskning",
           "allergy_care": "Allergipleje",
           "auto": "Auto",
@@ -2672,17 +2674,17 @@
           "pillow": "Pude",
           "plush_toys": "Bamser",
           "power_30": "Power 30",
-          "power_39": "Effekt: Hastighed",
+          "power_39": "Power 39",
           "power_49": "Power 49",
           "power_speed_79": "Turbohastighed 79'",
           "quick_15": "Hurtig 15",
           "quick_30": "Hurtig 30",
           "rack_dry": "Stativt\u00f8r",
           "refresh": "Opfrisk",
-          "rinse_spin": "Rinse + Spin",
+          "rinse_spin": "Skyl + centrifugering",
           "sensitive": "Sensitiv",
           "shirts": "Skjorter",
-          "silk_delicate": "Silke/Delikat",
+          "silk_delicate": "Silke/finvask",
           "sneakers_slippers": "Sneakers/hjemmesko",
           "spin": "Centrifugering",
           "sportswear": "Sportst\u00f8j",
@@ -2918,8 +2920,13 @@
           "1000": "1000 omdr./min",
           "1200": "1200 omdr./min",
           "1400": "1400 omdr./min",
+          "1600": "1600 omdr./min",
+          "200": "200 omdr./min",
+          "300": "300 omdr./min",
+          "400": "400 omdr./min",
           "600": "600 omdr./min",
           "800": "800 omdr./min",
+          "900": "900 omdr./min",
           "none": "Ingen",
           "off": "Fra"
         }
@@ -3903,9 +3910,6 @@
       },
       "delaystartcountdowntimer": {
         "name": "Nedt\u00e6lling til udskudt start"
-      },
-      "delaystarttime": {
-        "name": "Udskudt starttid"
       },
       "demo_mode_status": {
         "name": "Status for demotilstand"
@@ -5707,9 +5711,6 @@
       "remote_control_monitoring_set_commands_actions": {
         "name": "Overv\u00e5gning af fjernstyring: kommandohandlinger"
       },
-      "remote_hold": {
-        "name": "Fjernhold"
-      },
       "remotecontrolmode": {
         "name": "Fjernstyringstilstand"
       },
@@ -6046,7 +6047,7 @@
           "quick_15": "Hurtig 15",
           "refresh": "Opfrisk",
           "remote": "Fjernbetjening",
-          "rinse_spin": "Rinse + Spin",
+          "rinse_spin": "Skyl + centrifugering",
           "sensitive": "Sensitiv",
           "shirts": "Skjorter",
           "silk_delicate": "Silke/finvask",
